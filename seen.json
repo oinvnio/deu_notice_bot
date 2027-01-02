@@ -1,12 +1,12 @@
 {
   "_alerts": [
-    "notice:bids:2027-01-01",
-    "notice:dormitory:2027-01-01",
-    "notice:education:2027-01-01",
-    "notice:external:2027-01-01",
-    "notice:general:2027-01-01",
-    "notice:job:2027-01-01",
-    "notice:scholarship:2027-01-01"
+    "notice:bids:2027-01-02",
+    "notice:dormitory:2027-01-02",
+    "notice:education:2027-01-02",
+    "notice:external:2027-01-02",
+    "notice:general:2027-01-02",
+    "notice:job:2027-01-02",
+    "notice:scholarship:2027-01-02"
   ],
   "bids": [
     "87798",
